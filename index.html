@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner </title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+<nav class="bg-white  d-flex justify-content-between shadow shadow-sm ">
+    <div class="nav-header d-flex  ">
+        <div class="nav-icon fs-5  rounded-circle text-center p-2 mt-2  ">
+            <i class="fa-solid fa-utensils text-white pt-2 "></i>
+        </div>
+        <div class="nav-header-content ms-1 p-2">
+        <h1>What's For Dinner
+        </h1>
+        <p>Your daily meal inspiration</p>
+        </div>
+    </div>
+<ul class="nav justify-content-end  p-1 ">
+  <li class="nav-item mt-3 ">
+    <a class="nav-link active" aria-current="page" href="#"><i class="fa-solid fa-bookmark fs-5  text-secondary"></i></a>
+  </li>
+  <li class="nav-item mt-3 ">
+    <a class="nav-link" href="#"><i class="fa-solid fa-clock-rotate-left fs-5  text-secondary "></i></a>
+  </li>
+  <li class="nav-item mt-3">
+    <a class="nav-link" href="#"><i class="fa-solid fa-gear fs-5 text-secondary"></i></a>
+  </li>
+ <li class="nav-item mt-2">
+    <div class="nav-img w-100 ">
+    <a class="nav-link" href="#">  <img src="./imgs/avatar-4.jpg "  alt="" class="rounded-circle" ></i> </a>
+        </div>
+  </ul>
+</nav>
+      <div class="container mt-2 mb-3  ">
+       <div class="row d-flex rounded-4 bg-white gx-0 shadow-lg ">
+        <div class=" recipe-img col-4 position-relative    ">
+            <img id="recimgSrc" src= "./imgs/photo-1455619452474-d2be8b1e70cd.jpeg" class="img-fluid object-fit-cover rounded-start-4 "  alt="">
+          <div class="badge bg-white d-inline-flex position-absolute mt-2 ms-2 p-2 fs-6 start-0 text-black rounded-pill text-center">
+            <i class="fa-solid fa-star text-warning  "></i> 
+            <span  class="ms-2 me-2" > <span id="recRate">4.7 </span></span>
+             <span  class="me-2 fs-6 text-secondary fw-normal ">(<span class=" me-2"> <span id="revNum">389</span></span>reviews)</span>
+          </div>
+          <div class="img-hints col-11 position-absolute bottom-0 ms-3 mb-1
+             bg-white text-black d-flex rounded-3  z-1 pt-4 ">
+            <div class="prep-time col-4  text-center">
+                <i class="fa-solid fa-clock fs-4 pt-1 "></i>
+                <p class="text-secondary fw-normal">Prep Time</p>
+                <p> <span id="prepTime">20</span> min</p>
+            </div>
+             <div class="cook-time col-4   text-center">
+                <i class="fa-solid fa-fire-burner fs-4 pt-1 "></i>
+                <p class="text-secondary fw-normal">Cook Time</p>
+                <p> <span id="cookTime">30</span> min</p>
+            </div>
+             <div class="servings col-4   text-center">
+                <i class="fa-solid fa-users fs-4 pt-1 "></i>
+                <p class="text-secondary fw-normal">Servings</p>
+                <p ><span id="recMembers">4 </span>people</p>
+            </div>
+          </div>
+        </div>
+        <div class="recipe-content col-8 rounded-2 ps-4 pt-4">
+            <span class="badge"> <span id="recStatus">Intermediate</span></span>
+            <span class="badge"> <span id="recRegion">Asian</span></span>
+            <div class="meal-header row  col-12">
+                <div class="meal-header-content col-9 p-1">
+            <h1 class="fw-bolder " ><span id="recName">Chicken Tikka Masala</span></h1>
+            <p class="text-secondary fw-normal" id="recDisc">Rich and creamy Indian curry with tender chicken pieces</p>
+         </div>
+         <div class="meal-header-icons col-3 d-flex  p-3 justify-content-evenly ">
+            <a class="nav-link active justify-content-center align-content-center   " aria-current="page" href="#"><i class="fa-solid fa-bookmark fs-6 "></i></a>
+            <a class="nav-link active  justify-content-center align-content-center  ms-1" aria-current="page" href="#"><i class="fa-solid fa-share-nodes fs-6"></i></a>
+         </div>
+          </div>
+          <div class="card ext-time me-2 rounded-4 d-none ">
+         <div class="card-body row d-flex">
+          <i class="fa-solid fa-triangle-exclamation col-1 pt-4 fs-2"></i>
+           <div class="ext-time-content col-11 pt-3 " id="isExttime">
+           <h6>Extended Preparation Time</h6>
+          <p class="col-10 ">This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+         </div>   
+           </div>
+          </div>
+        <div class="rec-tabs p-2">
+
+      <ul class="nav nav-tabs mt-4" id="recipeTabs" role="tablist">
+     <li class="nav-item " role="presentation">
+      <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#ingredients" type="button">
+        <i class="fa-solid fa-list-check"></i> Ingredients
+      </button>
+     </li>
+
+     <li class="nav-item" role="presentation">
+      <button class="nav-link" data-bs-toggle="tab" data-bs-target="#instructions" type="button">
+        <i class="fa-solid fa-book-open"></i> Instructions
+      </button>
+     </li>
+
+     <li class="nav-item" role="presentation">
+      <button class="nav-link" data-bs-toggle="tab" data-bs-target="#nutrition" type="button">
+        <i class="fa-solid fa-chart-pie"></i> Nutrition
+      </button>
+     </li>
+
+     <li class="nav-item" role="presentation">
+      <button class="nav-link" data-bs-toggle="tab" data-bs-target="#chef-tips" type="button">
+        <i class="fa-solid fa-lightbulb"></i> Chef's Tips
+      </button>
+     </li>
+     </ul>
+     <div class="tab-content pt-3 ">
+
+     <div class="tab-pane fade show active" id="ingredients">
+      <ul>
+        <li>600g chicken breast, cubed</li>
+        <li>1 cup plain yogurt</li>
+        <li>2 tablespoons tikka masala paste</li>
+        <li>4 cloves garlic, minced</li>
+        <li>2 tablespoons ginger, grated</li>
+        <li>400g canned tomatoes</li>
+        <li>Fresh cilantro for garnish</li>
+      </ul>
+     </div>
+
+     <div class="tab-pane fade" id="instructions">
+      <ul>
+        <li>Marinate chicken in half the yogurt and 1 tablespoon tikka paste for at least 30 minutes.</li>
+        <li>Heat oil in a large pan, cook marinated chicken until browned. Remove and set aside.</li> 
+        <li>In the same pan, sauté onion until soft. Add garlic and ginger, cook for 1 minute.</li>
+        <li>Add remaining tikka paste and canned tomatoes. Simmer for 10 minutes.</li>
+        <li>Stir in coconut cream and remaining yogurt. Add chicken back to the pan.</li>
+        <li>Simmer for 15 minutes until sauce thickens. Garnish with cilantro and serve with rice.</li>
+     </ul>
+     </div>
+
+     <div class="tab-pane fade" id="nutrition">
+        <div class="row ">
+      <div class="col-sm-6 mb-3 mb-sm-0">
+     <div class="nutrition-card  p-2 shadow-none bg-light rounded-4">
+      <div class="card-body ">
+         <div class="card-type  d-flex justify-content-between  w-100 ">
+            <p><i class="fa-solid fa-fire ms-1 me-3 fs-5" id="fire"></i>Calories</p>
+           <span class="mt-2 me-1 p-1  fw-bolder"> <h5 class=" fw-bold">  <span id="kcalnum">450</span> kcal </h5> </span>
+        </div>
+      </div>
+     </div>
+     </div>
+      <div class="col-sm-6">
+     <div class="nutrition-card  p-2 shadow-none bg-light rounded-4">
+        <div class="card-type  d-flex justify-content-between  w-100 ">
+            <p><i class="fa-solid fa-dumbbell ms-1 me-3" id="protein"></i>Protein</p>
+            <span class="mt-2 me-1 p-1 fw-bold" ><h5 class=" fw-bold">  <span id="protnum">38</span>g </h5> </span>
+         </div>
+      </div>
+     </div>
+     <div class="col-sm-6 mb-3 mb-sm-0">
+     <div class="nutrition-card mt-3 p-2 shadow-none bg-light rounded-4">
+      <div class="card-body ">
+         <div class="card-type  d-flex justify-content-between  w-100 ">
+            <p><i class="fa-solid fa-wheat-awn ms-1 me-3" id="carb"></i>Carbohydrates</p>
+           <span class="mt-2 me-1 p-1 fw-bold"> <h5 class=" fw-bold">  <span id="carbnum">24</span>g </h5> </span>
+        </div>
+      </div>
+     </div>
+      </div>
+     <div class="col-sm-6">
+     <div class="nutrition-card mt-3 p-2 shadow-none bg-light rounded-4">
+        <div class="card-type  d-flex justify-content-between  w-100 ">
+            <p><i class="fa-solid fa-droplet ms-1 me-3" id="fat"></i>Fat</p>
+            <span class="mt-2 me-1 p-1 fw-bold"><h5 class=" fw-bold">  <span id="fatnum">22</span>g </h5></span>
+
+        </div>
+      </div>
+     </div>
+     <div class="col-sm-6 mb-3 mb-sm-0">
+     <div class="nutrition-card mt-3 p-2 shadow-none bg-light rounded-4">
+      <div class="card-body ">
+         <div class="card-type  d-flex justify-content-between  w-100 ">
+            <p><i class="fa-solid fa-seedling ms-1 me-3" id="fiber"></i>Fiber</p>
+            <span class="mt-2 me-1 p-1 fw-bold"><h5 class=" fw-bold" >  <span id="fibernum">4</span>g </h5> </span>
+        </div>
+        
+      </div>
+     </div>
+     </div>
+     <div class="col-sm-6">
+     <div class="nutrition-card mt-3 p-2 shadow-none bg-light rounded-3  d-flex">
+        <div class="card-type  d-flex justify-content-between  w-100  ">
+            <p><i class="fa-solid fa-cube ms-1 me-3 " id="soduim"></i>Sodium</p>
+            <span class="mt-2 me-1 p-1 fw-bold"><h5 class=" fw-bold" >  <span id="sodnum">760</span>mg </h5> </span>
+           
+        </div>
+      </div>
+     </div>
+     </div>
+
+      </div>
+       <div class="tab-pane fade" id="chef-tips" >
+      <div class=" cheif-card col-11 pt-3">
+      <p><i class="fa-solid fa-circle-check"></i> Marinate chicken overnight for deeper flavor</p>
+     </div>   
+     <div class="cheif-card col-11 pt-3">
+     <p><i class="fa-solid fa-circle-check"></i> Use full-fat coconut cream for richest sauce</p>
+      </div> 
+      <div class="cheif-card col-11 pt-3">
+      <p><i class="fa-solid fa-circle-check"></i> Adjust spice level by varying the tikka paste amount</p>
+     </div>  
+      <div class="cheif-card col-11 pt-3">
+       <p><i class="fa-solid fa-circle-check"></i> Serve with naan bread and basmati rice</p>
+      </div>   
+     </div>
+</div>
+   
+</div>
+ <div class="meal-btn  p-3">
+      <button onclick="generateMeal()" class=" btn  ms-2 w-25 text-white rounded-3 p-2 "><i class="fa-solid fa-arrows-rotate text-white"></i> Try Another Recipe</button>
+</div>
+    </div>
+    </div>
+       </div>
+
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+
